@@ -1,23 +1,50 @@
-import React, { useState } from "react";
-import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { addTodo } from "../api/todos";
 
-const TodoForm = () => {
+
+import React, { useState, useEffect } from "react";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { addTodo, updateTodo } from "../api/todos";
+
+const TodoForm = ({ editTodo, setEditTodo }) => {
   const [text, setText] = useState("");
+
   const queryClient = useQueryClient();
 
-  const mutation = useMutation({
-    mutationFn: (newTodo) => addTodo(newTodo),
+  
+  useEffect(() => {
+    if (editTodo) {
+      setText(editTodo.text);
+    }
+  }, [editTodo]);
+
+  // Add new todo
+  const addMutation = useMutation({
+    mutationFn: addTodo,
     onSuccess: () => {
       queryClient.invalidateQueries(["todos"]);
       setText("");
     },
   });
 
+  // Update existing todo
+  const updateMutation = useMutation({
+    mutationFn: updateTodo,
+    onSuccess: () => {
+      queryClient.invalidateQueries(["todos"]);
+      setText("");
+      setEditTodo(null);
+    },
+  });
+
+  
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!text.trim()) return;
-    mutation.mutate({ text });
+
+    if (editTodo) {
+      updateMutation.mutate({ ...editTodo, text });
+    } else {
+      addMutation.mutate({ text });
+    }
   };
 
   return (
@@ -26,11 +53,11 @@ const TodoForm = () => {
         type="text"
         value={text}
         onChange={(e) => setText(e.target.value)}
-        placeholder="Add new todo..."
-        className="flex-1 border border-gray-300 rounded p-2"
+        placeholder="Enter a todo..."
+        className="flex-1 border border-gray-300 p-2 rounded"
       />
       <button className="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
-        Add
+        {editTodo ? "Update" : "Add"}
       </button>
     </form>
   );

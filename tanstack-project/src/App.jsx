@@ -1,15 +1,20 @@
-import React from "react";
+// src/App.jsx
+import React, { useState } from "react";
 import TodoForm from "./components/TodoForm";
 import TodoList from "./components/TodoList";
 
-const App = () => {
+function App() {
+  const [editTodo, setEditTodo] = useState(null);
+
   return (
-    <div className="max-w-xl mx-auto mt-10 p-4 bg-gray-100 rounded shadow-md">
-      <h1 className="text-3xl font-bold mb-4 text-center text-blue-600">Todo App</h1>
-      <TodoForm />
-      <TodoList />
+    <div className="max-w-xl mx-auto p-4 mt-10">
+      <h1 className="text-3xl font-bold text-center text-blue-600 mb-4">
+        Todo App
+      </h1>
+      <TodoForm editTodo={editTodo} setEditTodo={setEditTodo} />
+      <TodoList setEditTodo={setEditTodo} />
     </div>
   );
-};
+}
 
 export default App;
