@@ -1,33 +1,107 @@
 {
   "todos": [
     {
-      "id": "3ee4",
-      "text": "hsbxj"
-    },
-    {
-      "id": "eedb",
-      "text": "hiii"
-    },
-    {
-      "id": "3e4e",
-      "text": "hjkl"
-    },
-    {
-      "id": "3e4e",
-      "text": "hjkl"
-    },
-    {
-      "id": "60be",
-      "text": "znbailjxil"
-    },
-    {
-      "id": "e5c5",
-      "text": "hiiii",
-      "category": "daily-fun",
+      "id": "1",
+      "text": "Learn React",
+      "description": "Study useState and useEffect hooks",
+      "category": "Learning",
       "tags": [
-        "hehehh",
-        "fun"
-      ]
+        "react",
+        "hooks"
+      ],
+      "image": "https://via.placeholder.com/300x200?text=React"
+    },
+    {
+      "id": "2",
+      "text": "Build Todo App",
+      "description": "Use TanStack Query and Tailwind CSS",
+      "category": "Project",
+      "tags": [
+        "todo",
+        "tanstack",
+        "tailwind"
+      ],
+      "image": "https://via.placeholder.com/300x200?text=Todo+App"
+    },
+    {
+      "id": "3",
+      "text": "Grocery Shopping",
+      "description": "Buy milk, bread, and fruits",
+      "category": "Personal",
+      "tags": [
+        "shopping",
+        "home"
+      ],
+      "image": "https://via.placeholder.com/300x200?text=Grocery"
+    },
+    {
+      "id": "4",
+      "text": "Read Harry Potter",
+      "description": "Finish book 3 and start book 4",
+      "category": "Hobby",
+      "tags": [
+        "harrypotter",
+        "reading",
+        "fantasy"
+      ],
+      "image": "https://via.placeholder.com/300x200?text=Harry+Potter"
+    },
+    {
+      "id": "5",
+      "text": "Workout",
+      "description": "30 minutes cardio + abs",
+      "category": "Health",
+      "tags": [
+        "fitness",
+        "routine"
+      ],
+      "image": "https://via.placeholder.com/300x200?text=Workout"
+    },
+    {
+      "id": "6",
+      "text": "Watch Documentary",
+      "description": "Finish the Planet Earth II episode",
+      "category": "Entertainment",
+      "tags": [
+        "documentary",
+        "nature"
+      ],
+      "image": "https://via.placeholder.com/300x200?text=Documentary"
+    },
+    {
+      "id": "7",
+      "text": "Write Blog",
+      "description": "Write about React vs Angular",
+      "category": "Writing",
+      "tags": [
+        "blog",
+        "react",
+        "angular"
+      ],
+      "image": "https://via.placeholder.com/300x200?text=Blog"
+    },
+    {
+      "id": "8",
+      "text": "Practice DSA",
+      "description": "Solve 5 problems on LeetCode",
+      "category": "Learning",
+      "tags": [
+        "dsa",
+        "leetcode"
+      ],
+      "image": "https://via.placeholder.com/300x200?text=DSA"
+    },
+    {
+      "id": "1754315982434",
+      "text": "books",
+      "description": "magic,fun",
+      "category": "movie",
+      "tags": [
+        "magic",
+        "harry",
+        ""
+      ],
+      "image": "https://imgs.search.brave.com/yHdBiKbGoAHbSxa0GG0JjmEOFJNWFUm7SCYGkosMONk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMxLmNicmltYWdl/cy5jb20vd29yZHBy/ZXNzL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI1LzAxL2V2ZXJ5/LW1ham9yLWJhdHRs/ZS1pbi10aGUtc2Vj/b25kLXdpemFyZGlu/Zy13YXIuanBn"
     }
   ]
 }
