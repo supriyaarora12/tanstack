@@ -1,9 +1,172 @@
 {
   "todos": [
     {
-      "id": 1,
-      "text": "Learn TanStack Query",
-      "completed": false
+      "text": "Learn React",
+      "description": "Study useState and useEffect hooks",
+      "category": "Learning",
+      "tags": [
+        "react",
+        "hooks"
+      ],
+      "image": "https://plus.unsplash.com/premium_photo-1669700572184-edbb6d28b452?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "text": "Build Todo App",
+      "description": "Use TanStack Query and Tailwind CSS",
+      "category": "Project",
+      "tags": [
+        "todo",
+        "tanstack",
+        "tailwind"
+      ],
+      "image": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "3",
+      "text": "Grocery Shopping",
+      "description": "Buy milk, bread, and fruits",
+      "category": "Personal",
+      "tags": [
+        "shopping",
+        "home"
+      ],
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "4",
+      "text": "Read Harry Potter",
+      "description": "Finish book 3 and start book 4",
+      "category": "Hobby",
+      "tags": [
+        "harrypotter",
+        "reading",
+        "fantasy"
+      ],
+      "image": "https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "5",
+      "text": "Workout",
+      "description": "30 minutes cardio + abs",
+      "category": "Health",
+      "tags": [
+        "fitness",
+        "routine"
+      ],
+      "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "6",
+      "text": "Watch Documentary",
+      "description": "Finish the Planet Earth II episode",
+      "category": "Entertainment",
+      "tags": [
+        "documentary",
+        "nature"
+      ],
+      "image": "https://plus.unsplash.com/premium_photo-1710409625244-e9ed7e98f67b?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "7",
+      "text": "Write Blog",
+      "description": "Write about React vs Angular",
+      "category": "Writing",
+      "tags": [
+        "blog",
+        "react",
+        "angular"
+      ],
+      "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "8",
+      "text": "Practice DSA",
+      "description": "Solve 5 problems on LeetCode",
+      "category": "Learning",
+      "tags": [
+        "dsa",
+        "leetcode"
+      ],
+      "image": "https://images.unsplash.com/photo-1611137577061-ad9154062d6c?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "9",
+      "text": "harrypotter",
+      "description": "magic,fun",
+      "category": "movie",
+      "tags": [
+        "magic",
+        "harry"
+      ],
+      "image": "https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "10",
+      "text": "book",
+      "description": "chemicals, reactions",
+      "category": "knowledge",
+      "tags": [
+        "chemistry",
+        "learn"
+      ],
+      "image": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "11",
+      "text": "balanced life",
+      "description": "life matters",
+      "category": "real life",
+      "tags": [
+        "peace",
+        "past"
+      ],
+      "image": "https://plus.unsplash.com/premium_photo-1673002094195-f18084be89ce?w=600&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "12",
+      "text": "exercise ",
+      "description": "balanced life ",
+      "category": "health",
+      "tags": [
+        "fresh",
+        "human"
+      ],
+      "image": "https://plus.unsplash.com/premium_photo-1679938885972-180ed418f466?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZXhlcmNpc2V8ZW58MHx8MHx8fDA%3D"
+    },
+    {
+      "text": "sleeping",
+      "description": "for relaxing body ",
+      "category": "health",
+      "tags": [
+        "need",
+        "benift"
+      ],
+      "image": "https://images.unsplash.com/photo-1531353826977-0941b4779a1c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2xlZXB8ZW58MHx8MHx8fDA%3D",
+      "id": "1754377850534"
+    },
+    {
+      "text": "happy birthday",
+      "description": "shgaunbdy",
+      "category": "reminder",
+      "tags": [
+        "party",
+        "funfood"
+      ],
+      "image": "https://images.unsplash.com/photo-1607977166054-ba266c446ba3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8aGFwcHklMjBiaXJ0aGRheXxlbnwwfHwwfHx8MA%3D%3D",
+      "id": "16"
+    },
+    {
+      "id": "18",
+      "text": "goto shopping",
+      "description": "for enjoying, wasting money",
+      "category": "date",
+      "tags": [
+        "need",
+        "benift"
+      ],
+      "image": "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2hvcHBpbmd8ZW58MHx8MHx8fDA%3D"
     }
   ]
 }
