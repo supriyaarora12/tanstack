@@ -51,7 +51,7 @@ const TodoForm = ({ editTodo, setEditTodo }) => {
     if (!text.trim()) return;
 
     const todoData = {
-  id: Date.now().toString(), // generates unique id
+  id: Date.now().toString(), 
   text,
   description,
   category,

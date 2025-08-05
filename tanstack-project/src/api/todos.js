@@ -1,14 +1,15 @@
 import axios from "axios";
 
 const API_URL = "http://localhost:3000/todos";
-
-export const getTodos = async ({ pageParam = 1 }) => {
-  const res = await axios.get(`${API_URL}?_page=${pageParam}&_limit=5`);
-  return {
-    data: res.data,
-    nextPage: res.data.length > 0 ? pageParam + 1 : undefined
+export const getTodos = async (pageParam = 1) => {
+  const res = await axios.get(`${API_URL}?_page=${pageParam}&_limit=5&_sort=id&_order=asc`);
+   return {
+    data: res.data, 
+    nextPage: res.data.length === 5 ? pageParam + 1 : undefined
   };
 };
+
+
 
 export const addTodo = async (newTodo) => {
   const res = await axios.post(API_URL, newTodo);
